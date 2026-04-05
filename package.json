@@ -1,0 +1,37 @@
+{
+  "name": "debugging-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for structured debugging assistance",
+  "main": "build/index.js",
+  "bin": {
+    "debugging-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc --watch",
+    "inspect": "npx @modelcontextprotocol/inspector node build/index.js",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "keywords": [
+    "mcp",
+    "debugging",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@types/ws": "^8.18.1",
+    "@vscode/debugprotocol": "^1.68.0",
+    "axios": "^1.14.0",
+    "ws": "^8.20.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
